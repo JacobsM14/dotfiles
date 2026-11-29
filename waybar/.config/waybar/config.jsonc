@@ -11,8 +11,23 @@
     "modules-center": ["clock"],
     "modules-right": ["tray", "pulseaudio", "network", "power-profiles-daemon", "battery"],
 
+    // Cada escritorio muestra el número + un icono por cada ventana abierta,
+    // así se ve que hay más apps aunque una esté maximizada (SUPER+F).
+    // Los iconos llevan el espacio delante (separador vacío) para que un
+    // escritorio vacío quede como "1" sin espacio sobrante.
     "hyprland/workspaces": {
-        "format": "{id}"
+        "format": "{id}{windows}",
+        "format-window-separator": "",
+        "window-rewrite-default": " ",
+        "window-rewrite": {
+            "class<foot(client)?>":                  " ",
+            "class<zen.*>":                          " ",
+            "class<discord>":                        " 󰙯",
+            "class<[Ss]potify>":                     " ",
+            "class<[Tt]hunar>":                      " ",
+            "class<[Cc]ode>":                        " 󰨞",
+            "class<org\\.pulseaudio\\.pavucontrol>": " "
+        }
     },
 
     "hyprland/window": {
