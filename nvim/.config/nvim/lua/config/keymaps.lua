@@ -7,3 +7,8 @@ vim.keymap.set("t", "<C-h>", "<C-\\><C-n><C-w>h", { desc = "Ir a la ventana izqu
 vim.keymap.set("t", "<C-j>", "<C-\\><C-n><C-w>j", { desc = "Ir a la ventana de abajo" })
 vim.keymap.set("t", "<C-k>", "<C-\\><C-n><C-w>k", { desc = "Ir a la ventana de arriba" })
 vim.keymap.set("t", "<C-l>", "<C-\\><C-n><C-w>l", { desc = "Ir a la ventana derecha" })
+
+-- Abrir/cerrar la terminal con Alt+t (Ctrl+/ no va bien en teclado español)
+vim.keymap.set({ "n", "t" }, "<M-t>", function()
+  Snacks.terminal(nil, { cwd = LazyVim.root() })
+end, { desc = "Terminal (raíz del proyecto)" })
