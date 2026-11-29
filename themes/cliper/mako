@@ -1,0 +1,5 @@
+background-color=#0f1e22ee
+text-color=#e8e2d0
+border-color=#6cc0bc
+progress-color=over #1b3238
+format=<span weight="600" foreground="#6cc0bc">%s</span>\n%b

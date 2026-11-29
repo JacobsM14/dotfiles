@@ -1,0 +1,91 @@
+@import "colors.css";
+
+* {
+    font-family: "Pixelify Sans", "Symbols Nerd Font", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: alpha(@bg, 0.85);
+    color: @fg;
+    border: 1px solid @accent;
+    border-radius: 2px;
+}
+
+/* Escritorios */
+#workspaces button {
+    padding: 0 8px;
+    color: @muted;
+    background: transparent;
+}
+
+#workspaces button.active {
+    color: @accent;
+    margin: 1px;
+    box-shadow: inset 0 -2px @accent;
+}
+
+#workspaces button.urgent {
+    color: @urgent;
+}
+
+#workspaces button:hover {
+    background: @surface;
+    box-shadow: inset 0 -2px @muted;
+}
+
+/* Módulos */
+#window,
+#clock,
+#tray,
+#pulseaudio,
+#network,
+#power-profiles-daemon,
+#battery {
+    padding: 0 10px;
+}
+
+#window {
+    color: @muted;
+}
+
+#clock {
+    color: @accent;
+    font-weight: 600;
+}
+
+#pulseaudio.muted,
+#network.disconnected {
+    color: @muted;
+}
+
+#battery.warning:not(.charging) {
+    color: @accent;
+}
+
+#battery.critical:not(.charging) {
+    color: @urgent;
+}
+
+#power-profiles-daemon.performance {
+    color: @accent;
+}
+
+#power-profiles-daemon.power-saver {
+    color: @accent2;
+}
+
+/* Tooltips */
+tooltip {
+    background: @bg;
+    border: 2px solid @accent;
+    border-radius: 6px;
+}
+
+tooltip label {
+    color: @fg;
+}

@@ -1,0 +1,6 @@
+blesh-git
+chicago95-icon-theme-git
+spotify
+visual-studio-code-bin
+yay-bin
+zen-browser-bin

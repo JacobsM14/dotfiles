@@ -1,0 +1,22 @@
+@define-color window_bg_color #0f1e22;
+@define-color window_fg_color #e8e2d0;
+@define-color view_bg_color #1b3238;
+@define-color view_fg_color #e8e2d0;
+@define-color headerbar_bg_color #0f1e22;
+@define-color headerbar_fg_color #e8e2d0;
+@define-color sidebar_bg_color #0f1e22;
+@define-color sidebar_fg_color #e8e2d0;
+@define-color card_bg_color #1b3238;
+@define-color popover_bg_color #1b3238;
+@define-color dialog_bg_color #0f1e22;
+@define-color accent_bg_color #6cc0bc;
+@define-color accent_color #6cc0bc;
+@define-color accent_fg_color #0f1e22;
+:root {
+  --window-bg-color: #0f1e22; --window-fg-color: #e8e2d0;
+  --view-bg-color: #1b3238;   --view-fg-color: #e8e2d0;
+  --headerbar-bg-color: #0f1e22; --headerbar-fg-color: #e8e2d0;
+  --sidebar-bg-color: #0f1e22;   --sidebar-fg-color: #e8e2d0;
+  --card-bg-color: #1b3238; --popover-bg-color: #1b3238; --dialog-bg-color: #0f1e22;
+  --accent-bg-color: #6cc0bc; --accent-color: #6cc0bc; --accent-fg-color: #0f1e22;
+}

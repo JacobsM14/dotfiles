@@ -1,0 +1,10 @@
+* {
+    bg: #0f1e22;
+    surface: #1b3238;
+    fg: #e8e2d0;
+    muted: #808d83;
+    accent: #6cc0bc;
+    accent2: #b9d6e0;
+    urgent: #c8574a;
+    bg-alpha: #0f1e22cc;
+}
