@@ -12,3 +12,7 @@ vim.keymap.set("t", "<C-l>", "<C-\\><C-n><C-w>l", { desc = "Ir a la ventana dere
 vim.keymap.set({ "n", "t" }, "<M-t>", function()
   Snacks.terminal(nil, { cwd = LazyVim.root() })
 end, { desc = "Terminal (raíz del proyecto)" })
+
+-- Teclado español: ñ y ç hacen de [ y ] (anterior / siguiente)
+vim.keymap.set({ "n", "x", "o" }, "ñ", "[", { remap = true, desc = "Anterior ([)" })
+vim.keymap.set({ "n", "x", "o" }, "ç", "]", { remap = true, desc = "Siguiente (])" })
