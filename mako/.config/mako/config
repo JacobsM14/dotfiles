@@ -3,7 +3,7 @@ include=~/dotfiles/themes/current/mako
 
 # Estilo
 font=Pixelify Sans Regular 11
-width=200
+width=350
 height=150
 margin=10
 padding=7
