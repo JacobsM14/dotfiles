@@ -51,6 +51,9 @@ hl.config({
 	animations = {
 		enabled = true,
 	},
+	xwayland = {
+		force_zero_scaling = true, -- Set to true to force XWayland clients to use 1:1 scaling (no scaling)
+	},
 })
 
 -------------------
