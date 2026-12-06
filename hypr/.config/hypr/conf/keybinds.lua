@@ -30,6 +30,13 @@ hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle only
 -- Maximize a application
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized" }))
 
+-- Redimensionar la ventana activa (mantén pulsado para seguir)
+local resize = { repeating = true }
+hl.bind(v.mainMod .. " + CTRL + SHIFT + right", hl.dsp.window.resize({ x = 40, y = 0, relative = true }), resize)
+hl.bind(v.mainMod .. " + CTRL + SHIFT + left", hl.dsp.window.resize({ x = -40, y = 0, relative = true }), resize)
+hl.bind(v.mainMod .. " + CTRL + SHIFT + down", hl.dsp.window.resize({ x = 0, y = 40, relative = true }), resize)
+hl.bind(v.mainMod .. " + CTRL + SHIFT + up", hl.dsp.window.resize({ x = 0, y = -40, relative = true }), resize)
+
 -- Exit Hyprland
 hl.bind(
 	mainMod .. " + M",
