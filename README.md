@@ -30,7 +30,7 @@ Se puede volver a ejecutar sin problema.
 | `rofi`        | solo el menú de temas (`themes-menu.rasi`); colores en `colors.rasi` → tema |
 | `mako`        | notificaciones; colores en el tema (`include=`)                         |
 | `gtk`         | `settings.ini` y `gtk.css` → tema                                       |
-| `nvim`        | LazyVim                                                                 |
+| `nvim`        | LazyVim (ñ / ç hacen de `[` / `]` en teclado español)                   |
 | `fonts`       | Azeret Mono y Pixelify Sans                                             |
 | `apps-hidden` | `.desktop` con `NoDisplay=true` para ocultarlos del lanzador            |
 | `spotify`     | `spotify-flags.conf` (Wayland nativo)                                   |
@@ -73,12 +73,16 @@ Cada tema (`themes/<tema>/`) lleva:
 | SUPER+flechas            | mover el foco                       |
 | SUPER+SHIFT+flechas      | mover ventana                       |
 | SUPER+CTRL+flechas       | intercambiar ventana                |
+| SUPER+CTRL+SHIFT+flechas | redimensionar ventana (mantener para seguir) |
 | SUPER+1…0 / SUPER+SHIFT+1…0 | ir a escritorio / mover ventana  |
 | SUPER+S / SUPER+SHIFT+S  | scratchpad / mover al scratchpad    |
 | Print / SHIFT+Print      | captura de región / pantalla completa (`~/Pictures/Screenshots` + portapapeles) |
 | 3 dedos horizontal       | cambiar de escritorio               |
 
 Inactividad (hypridle): bloquea a los 5 min, apaga la pantalla a los 5,5 y suspende a los 15.
+
+Emulador de Android: al abrirse se coloca a la derecha con el 20 % del ancho, y lo mantiene
+al moverlo con SUPER+SHIFT+flechas (`conf/emulator.lua`).
 
 ## Mantenimiento
 
